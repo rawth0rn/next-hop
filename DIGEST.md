@@ -1,31 +1,35 @@
 # Next Hop run digest
 
-Run: run-20261116T151720Z  
-Status: partial  
-Run cost: $0.2669  
-Month-to-date: $1.0091
+Run: run-20261130T150605Z  
+Status: ok  
+Run cost: $0.0054  
+Month-to-date: $1.1083
 
-## Published
-- [iot-edge] [ABB and Samsung integrate building automation through single integrator channel](https://rawth0rn.github.io/next-hop/iot-edge/2026-11-16-abb-and-samsung-integrate-building-automation-through-single/)
-- [iot-edge] [INC-SRv6 repurposes SRv6 headers for UAV mesh failover](https://rawth0rn.github.io/next-hop/iot-edge/2026-11-16-inc-srv6-repurposes-srv6-headers-for-uav-mesh-failover/)
-- [iot-edge] [Dual-Layer Reinforcement Learning for Maritime Edge Deployment](https://rawth0rn.github.io/next-hop/iot-edge/2026-11-16-dual-layer-reinforcement-learning-for-maritime-edge-deployme/)
-- [data-center] [Meta Shows MetaRoCE Adapter for Million-GPU Clusters at OCP Summit](https://rawth0rn.github.io/next-hop/data-center/2026-11-16-meta-shows-metaroce-adapter-for-million-gpu-clusters-at-ocp/)
-- [data-center] [TE Connectivity Announces 448G Front-Panel Standard with NVIDIA and Cisco](https://rawth0rn.github.io/next-hop/data-center/2026-11-16-te-connectivity-announces-448g-front-panel-standard-with-nvi/)
-- [cloud-native] [Amazon VPC Lattice Bridges JWT and SigV4 for External gRPC](https://rawth0rn.github.io/next-hop/cloud-native/2026-11-16-amazon-vpc-lattice-bridges-jwt-and-sigv4-for-external-grpc/)
-- [cloud-native] [AWS Ships Cloud WAN Flow Logs for Global Traffic Monitoring](https://rawth0rn.github.io/next-hop/cloud-native/2026-11-16-aws-ships-cloud-wan-flow-logs-for-global-traffic-monitoring/)
-- [telecom] [FCC schedules upper C-Band auction for April 2027](https://rawth0rn.github.io/next-hop/telecom/2026-11-16-fcc-schedules-upper-c-band-auction-for-april-2027/)
-- [telecom] [Nokia Federal wins DoW contract to prototype 5G/6G sensing](https://rawth0rn.github.io/next-hop/telecom/2026-11-16-nokia-federal-wins-dow-contract-to-prototype-5g-6g-sensing/)
-- [telecom] [LMT Defence builds 5G drone module for military networks](https://rawth0rn.github.io/next-hop/telecom/2026-11-16-lmt-defence-builds-5g-drone-module-for-military-networks/)
-- [physical-infrastructure] [UK datacenter planning applications triple in three years](https://rawth0rn.github.io/next-hop/physical-infrastructure/2026-11-16-uk-datacenter-planning-applications-triple-in-three-years/)
-- [physical-infrastructure] [Data center restrictions win in 43 of 44 midterm ballots](https://rawth0rn.github.io/next-hop/physical-infrastructure/2026-11-16-data-center-restrictions-win-in-43-of-44-midterm-ballots/)
-- [satellite-space] [SpaceX catches Starship booster on first orbital return](https://rawth0rn.github.io/next-hop/satellite-space/2026-11-16-spacex-catches-starship-booster-on-first-orbital-return/)
-- [satellite-space] [SpaceX Catches Starship After Orbital Flight](https://rawth0rn.github.io/next-hop/satellite-space/2026-11-16-spacex-catches-starship-after-orbital-flight/)
-- [satellite-space] [Amazon loses first Kuiper satellites in ULA Vulcan launch anomaly](https://rawth0rn.github.io/next-hop/satellite-space/2026-11-16-amazon-loses-first-kuiper-satellites-in-ula-vulcan-launch-an/)
+## Sectors with no post this run
+- iot-edge: all candidates dropped by QA
+- data-center: all candidates dropped by QA
+- cloud-native: all candidates dropped by QA
+- telecom: all candidates dropped by QA
+- physical-infrastructure: all candidates dropped by QA
+- satellite-space: all candidates dropped by QA
 
 ## Dropped by QA
-- data-center: Marvell and Penguin Solutions aim to end the RAMpocalypse with photoni (source already covered by a published post)
+- iot-edge: Private 5G startups challenge incumbents as deployments near 10,000, s (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:iot-edge): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- iot-edge: Vodafone activates resilient integrated terrestrial and satellite conn (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:iot-edge): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- iot-edge: Ericsson and Altair Semiconductor complete first eRedCap connection to (source already covered by a published post)
+- data-center: What Is Reconfiguration Delay, Really? An End-to-End View of Photonic  (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:data-center): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- data-center: AI data centers force network operators to wait up to 18 months for eq (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:data-center): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- data-center: Beyond Throttling: The Case for Dynamic NIC Oversubscription in IaaS C (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:data-center): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- cloud-native: The model inside the server: Network design for inference on a few GPU (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:cloud-native): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- telecom: Viettel-led VTS subsea cable project enters construction phase (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:telecom): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- telecom: South Korea wraps up nationwide 5G SA deployment, eyes tiered service  (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:telecom): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- telecom: Telefonica rolls out 5G+ across Madrid metro (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:telecom): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- physical-infrastructure: AI boom leaves network operators waiting up to 18 months for kit (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:physical-infrastructure): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- satellite-space: Northwood Space Demonstrates Full-Duplex Contacts With Government Sate (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:satellite-space): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- satellite-space: EnduroSat Buys 2 Dedicated Launches from Blue Origin (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:satellite-space): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
+- satellite-space: FCC Approves SpaceX’s 1-Million Satellite Orbital Data Center Constell (LLM call failed after 3 attempts (model=moonshotai/kimi-k2-thinking, stage=write:satellite-space): HTTPError('404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions'))
 
 ## Warnings
 - feed auto-disabled after repeated failures: Fierce Network
 
-Generated 2026-11-16T07:54:50-08:00
+Generated 2026-11-30T07:18:16-08:00
